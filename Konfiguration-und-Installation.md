@@ -4,18 +4,23 @@
 
 Konfigurationseinstellungen:
 
-    vertecServiceUrl=http://vertecserver.domain.local:8090/xml/
-    vertecServiceUser=UserName
-    vertecServicePassword=Password
-    defaultPhaseIdWennNichtZugeordnet=1234
-    defaultPhaseIdWennNachbearbeitungNoetig=5678
+    vertecServiceUrl=http://vertecserver.domain.local:8081/xml
+    vertecAuthServiceUrl=http://vertecserver.domain.local/auth/xml
+    vertecServiceUser={username}
+    vertecServicePassword={password}
+    useVertecCloudAuth=true
+    defaultPhaseIdWennNichtZugeordnet=5812
+    defaultPhaseIdWennNachbearbeitungNoetig=5813
     zeigeProjektbeschrieb=false
-    projektbeschriebMaxLaenge=0
+    projektbeschriebMaxLaenge=25
     enableCaching=false;
 
 Die ID's der in Vertec erzeugten Phasen für Leistungen, welche nicht zugeordnet werden konnten oder nachbearbeitet werden müssen erhält man, indem in Vertec auf der entsprechenden Phase der Dialog "Eigenschaften" geöffnet wird. Die dort angezeigte Interne ID ist zu verwenden.
 
 Die Konfigurationseinstellung enableCaching=true führt dazu, dass Daten zu Benutzern und Projektphasen gecached werden. Dies kann die Performance leicht verbessern, wurde aber in dieser Konfiguration nicht umfassend getestet.
+
+### Vertec Cloud Service
+Falls useVertecCloudAuth den Wert true hat wird über den Cloud Service per definierter Username/Password Kombination ein Token angefordert und im Cache zwischengespeichert. Dieses Token wird für die Authentifizierung beim XML Server verwenden. Ist der Wert auf false wird bei jedem Request die definierte Username/Password Kombination zur Authentifizierung verwendet. Die Verwendung des Vertec Cloud Service benötigt ausserdem die Einstellung vertecAuthServiceUrl.
 
 ### Projekt-Beschrieb
 
