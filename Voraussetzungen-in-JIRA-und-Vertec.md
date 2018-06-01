@@ -1,8 +1,8 @@
 ## Unterstützte Versionen
 
-JIRA: 5.2.11 - 7.0.9 (Es wurden keine Tests mit anderen Versionen von Jira durchgeführt)
+JIRA: 5.2.11 - 7.8.2 (Es wurden keine Tests mit anderen Versionen von Jira durchgeführt)
 
-Vertec: 5.6.x - 5.8.x (Es wurden keine Tests mit anderen Versionen von Jira durchgeführt)
+Vertec: 5.6.x - 6.2.x (Es wurden keine Tests mit anderen Versionen von Jira durchgeführt)
 
 ## Generelle Voraussetzungen
 
