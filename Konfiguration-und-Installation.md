@@ -21,6 +21,8 @@ Die ID's der in Vertec erzeugten Phasen für Leistungen, welche nicht zugeordnet
 
 Die Konfigurationseinstellung enableCaching=true führt dazu, dass Daten zu Benutzern und Projektphasen gecached werden. Dies kann die Performance leicht verbessern, wurde aber in dieser Konfiguration nicht umfassend getestet.
 
+Im Feld "vertecJiraReferenceField" wird der Name des Feldes angegeben in dem die Jira Referenz ID der Jira Leistungsbuchung gespeichert wird. Dieses Feld kann ein Feld sein welches sich in der Datenbanktabelle "OffeneLeistung" befindet, oder ein Zusatzfeld. Falls es sich bei der Angabe um ein Zusatzfeld handelt muss die Einstellung "vertecJiraReferenceFieldIsZusatzfeld" auf den Wert "true" gesetzt werden. Andernfalls geben Sie für dieses Einstellung den Wert "false". Bei Fehlerhafter Konfiguration dieser beiden Einstellungen kann es zu Fehlern beim Erstellen, Löschen oder Ändern von Leistungen kommen.
+
 ### Vertec Cloud Service
 Falls useVertecCloudAuth den Wert true hat wird über den Cloud Service per definierter Username/Password Kombination ein Token angefordert und im Cache zwischengespeichert. Dieses Token wird für die Authentifizierung beim XML Server verwenden. Ist der Wert auf false wird bei jedem Request die definierte Username/Password Kombination zur Authentifizierung verwendet. Die Verwendung des Vertec Cloud Service benötigt ausserdem die Einstellung vertecAuthServiceUrl.
 
