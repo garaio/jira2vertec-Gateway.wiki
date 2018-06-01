@@ -9,6 +9,8 @@ Konfigurationseinstellungen:
     vertecServiceUser={username}
     vertecServicePassword={password}
     useVertecCloudAuth=true
+    vertecJiraReferenceField=referenz
+    vertecJiraReferenceFieldIsZusatzfeld=false
     defaultPhaseIdWennNichtZugeordnet=5812
     defaultPhaseIdWennNachbearbeitungNoetig=5813
     zeigeProjektbeschrieb=false
